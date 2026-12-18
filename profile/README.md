@@ -1,6 +1,6 @@
 # Christen Research Group
 
-**Process-relational modelling and high-performance simulation of complex systems**
+**Whiteheadian computational engineering: process-relational modelling and high-performance simulation of complex systems**
 Institute for Information Systems, FHNW University of Applied Sciences and Arts Northwestern Switzerland, Olten · led by [Prof. Dr. Patrik Christen](https://www.patrikchristen.com)
 
 We build mathematical models and simulation software for systems whose structure changes as they run: economies whose supply networks rewire after a shock, cybercrime ecosystems whose actors and platforms keep shifting, and cellular automata whose patterns emerge and dissolve. Our work brings together three things that are usually kept apart:
