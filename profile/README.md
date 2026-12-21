@@ -49,17 +49,21 @@ All repositories in `christen-group` follow a standardized lowercase, hyphen-sep
    `<area>-<topic>-<firstauthor>-<year>`
 2. **Seminar & Course Projects:**  
    `<area>-<topic>-seminar-<firstauthor>-<year>`
-3. **Core Group & Long-Lived Software (Grants & Fellows):**  
+3. **Research Projects (grant-funded, long-lived):**  
    `<area>-<project>` *(no author or year suffix)*
+
+The year is the year the work starts.
 
 #### Area prefixes
 
-| Prefix | Research Area | Paper / Student Artifact Example | Core Software Example |
-| :--- | :--- | :--- | :--- |
-| **`abm-`** | Agent-based modelling methods, partitioning, and simulation engines | `abm-partitioning-graf-2026`<br>`abm-memory-tofighi-2026` | `abm-unbifurcate`<br>`abm-ecs-engine` |
-| **`prog-`** | Programming languages, memory layouts, data structures, and compilers | `prog-soa-containers-meier-2027` | `prog-immutable-regions` |
-| **`econ-`** | Applied economic models, market dynamics, and policy analysis | `econ-supply-shocks-smith-2027` | `econ-macro-calibration` |
-| **`crime-`** | Crime modelling, illicit networks, fraud, and computational criminology | `crime-network-disruption-keller-2026`<br>`crime-fraud-seminar-brunner-2027` | `crime-graph-analysis` |
+| Prefix | Research area | Examples |
+| :--- | :--- | :--- |
+| **`abm-`** | Agent-based modelling methods, partitioning, and simulation | `abm-partitioning-graf-2026`<br>`abm-memory-tofighi-2026` |
+| **`ca-`** | Cellular automata, emergent patterns, and motif analysis | `ca-motif-fingerprinting` (project) |
+| **`prog-`** | Programming languages, memory layouts, data structures, and hardware-aware programming | `prog-julia-cpp-ackermann-2026`<br>`prog-memory-locality-werthmueller-2027` |
+| **`math-`** | Process-relational mathematics and formal verification (Lean) | `math-lean-model-classes-wyss-2027` |
+| **`ai-`** | AI agents, AI safety, and AI ethics | `ai-reward-hacking-martin-2026`<br>`ai-agent-boundaries-peechatt-2027` |
+| **`econ-`** | Applied economic models, market dynamics, and policy analysis | `econ-network-rewiring-shalavylo-2026` |
 
 > **Tip on overlapping topics:** Classify repositories by their **primary methodological or domain contribution** (e.g., an ABM partitioning engine evaluated on an economic model uses `abm-`), and use **GitHub Topics** (`abm`, `programming`, `economics`, `crime`, `bsc-thesis`, `seminar`, `fellow`, `paper-artifact`) to cross-link related areas.
 
