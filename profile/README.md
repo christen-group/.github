@@ -1,9 +1,15 @@
 # Christen Research Group
 
-**Whiteheadian computational engineering: process-relational modelling and high-performance simulation of socio-technical systems**
-Institute for Information Systems, FHNW University of Applied Sciences and Arts Northwestern Switzerland, Olten · led by [Prof. Dr. Patrik Christen](https://www.patrikchristen.com)
+[Patrik Christen](https://www.patrikchristen.com)  
+Professor of Applied Mathematics, [Institute for Information Systems, FHNW](https://www.fhnw.ch/en/business/about/institutes/information-systems)  
+Associate Fellow, [INET Oxford](https://www.inet.ox.ac.uk), University of Oxford  
+[ORCID](https://orcid.org/0000-0001-8854-0682)
 
-We build mathematical models and simulation software for systems whose structure changes as they run: economies whose supply networks rewire after a shock, cybercrime ecosystems whose actors and platforms keep shifting, and cellular automata whose patterns emerge and dissolve. Our work brings together three things that are usually kept apart:
+**Whiteheadian computational engineering: process-relational modelling and high-performance simulation of socio-technical systems**
+
+We build mathematical models and simulation software for systems whose structure changes as they run: economies whose supply networks rewire after a shock, cybercrime ecosystems whose actors and platforms keep shifting, and cellular automata whose patterns emerge and dissolve.
+
+Our work brings together three things that are usually kept apart:
 
 - **Process-relational mathematics**, inspired by A. N. Whitehead's philosophy of organism, in which relations and events, not fixed objects, are the basic building blocks.
 - **Agent-based and cellular-automata models** of economic, social and socio-technical systems.
