@@ -35,8 +35,7 @@ Publications: [journal articles](https://www.patrikchristen.com/journal_publicat
 
 ## Contact
 
-Prof. Dr. Patrik Christen · Professor of Applied Mathematics, FHNW · Associate Fellow, Complexity Group, [INET Oxford](https://www.inet.ox.ac.uk), University of Oxford
-[Website](https://www.patrikchristen.com) · [ORCID 0000-0001-8854-0682](https://orcid.org/0000-0001-8854-0682)
+[Website](https://www.patrikchristen.com) · [ORCID](https://orcid.org/0000-0001-8854-0682)
 
 ---
 
