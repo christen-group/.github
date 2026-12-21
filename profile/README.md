@@ -12,7 +12,7 @@ Our work brings together three things that are usually kept apart:
 
 ## Repositories
 
-| Repository | What it is | Artefact |
+| Repository | Description | Artefact |
 |---|---|---|
 | [abm-partitioning-graf-2026](https://github.com/christen-group/abm-partitioning-graf-2026) | Dependency-based framework for assessing how well dynamic agent-based economic models can be partitioned for parallel execution (controlled prototype and INET Oxford macromodel) | Paper,&nbsp;C.&nbsp;Graf&nbsp;&amp;&nbsp;P.&nbsp;Christen,&nbsp;[arXiv:2612.26621](https://arxiv.org/abs/2612.26621),&nbsp;2026<br>[BSc&nbsp;thesis](https://studierendenprojekte.wirtschaft.fhnw.ch/en/view/4906),&nbsp;C.&nbsp;Graf,&nbsp;FHNW,&nbsp;2026<br>Code,&nbsp;Zenodo,&nbsp;[DOI&nbsp;10.5281/zenodo.25292488](https://doi.org/10.5281/zenodo.25292488),&nbsp;2026 |
 
