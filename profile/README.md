@@ -14,7 +14,7 @@ Our work brings together three things that are usually kept apart:
 
 | Repository | What it is | Paper / thesis |
 |---|---|---|
-| [abm-partitioning-graf-2026](https://github.com/christen-group/abm-partitioning-graf-2026) | Dependency-based framework for assessing how well dynamic agent-based economic models can be partitioned for parallel execution (controlled prototype and INET Oxford macromodel) | Paper, Graf & Christen, [arXiv:2612.26621](https://arxiv.org/abs/2612.26621)<br>BSc thesis, C. Graf<br>[DOI 10.5281/zenodo.25292488](https://doi.org/10.5281/zenodo.25292488) |
+| [abm-partitioning-graf-2026](https://github.com/christen-group/abm-partitioning-graf-2026) | Dependency-based framework for assessing how well dynamic agent-based economic models can be partitioned for parallel execution (controlled prototype and INET Oxford macromodel) | Paper,&nbsp;C.&nbsp;Graf&nbsp;&amp;&nbsp;P.&nbsp;Christen,&nbsp;[arXiv:2612.26621](https://arxiv.org/abs/2612.26621)<br>BSc&nbsp;thesis,&nbsp;C.&nbsp;Graf<br>[DOI&nbsp;10.5281/zenodo.25292488](https://doi.org/10.5281/zenodo.25292488) |
 
 <!-- Add one row per public repository. Student theses: name the student and degree. -->
 
