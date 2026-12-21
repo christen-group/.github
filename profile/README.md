@@ -31,11 +31,11 @@ Interested in a thesis on agent-based modelling, simulation or process-relationa
 - Preprints on [arXiv](https://arxiv.org)
 - "Cite this repository" metadata in each project
 
-Publications: [journal articles](https://www.patrikchristen.com/journal_publications.html) · [conference papers](https://www.patrikchristen.com/conference_full_papers.html)
+Publications: [journal articles](https://www.patrikchristen.com/journal_publications.html) / [conference papers](https://www.patrikchristen.com/conference_full_papers.html)
 
 ## Contact
 
-[Website](https://www.patrikchristen.com) · [ORCID](https://orcid.org/0000-0001-8854-0682)
+[Website](https://www.patrikchristen.com) / [ORCID](https://orcid.org/0000-0001-8854-0682)
 
 ---
 
