@@ -22,7 +22,7 @@ Our work brings together three things that are usually kept apart:
 
 Bachelor's and master's students at FHNW publish their thesis code and data here once the thesis is graded. Each project has its own repository with a README, a licence, citation metadata (`CITATION.cff`) and a Zenodo DOI for every release, so that results can be reproduced and cited. Current and [previous students](https://www.patrikchristen.com/previous_students.html) are listed on the website.
 
-Interested in a thesis on agent-based modelling, simulation or process-relational mathematics? Get in touch (contact below).
+Interested in a thesis on agent-based modelling, simulation or process-relational mathematics? Get in touch via the [website](https://www.patrikchristen.com).
 
 ## Open science
 
@@ -32,10 +32,6 @@ Interested in a thesis on agent-based modelling, simulation or process-relationa
 - "Cite this repository" metadata in each project
 
 Publications: [journal articles](https://www.patrikchristen.com/journal_publications.html) / [conference papers](https://www.patrikchristen.com/conference_full_papers.html)
-
-## Contact
-
-[Website](https://www.patrikchristen.com) / [ORCID](https://orcid.org/0000-0001-8854-0682)
 
 ---
 
