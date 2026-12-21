@@ -7,8 +7,8 @@ We build mathematical models and simulation software for systems whose structure
 Our work brings together three things that are usually kept apart:
 
 - **Process-relational mathematics**, inspired by A. N. Whitehead's philosophy of organism, in which relations and events, not fixed objects, are the basic building blocks.
-- **Agent-based and cellular-automata models** of economic, social and socio-technical systems.
-- **Hardware-aware simulation software** that runs such models efficiently on multicore CPUs, GPUs and supercomputers.
+- **Agent-based and cellular-automata models** of economic, social, and socio-technical systems.
+- **Hardware-aware simulation software** that runs such models efficiently on multicore CPUs, GPUs, and supercomputers.
 
 ## Repositories
 
@@ -24,9 +24,9 @@ Grant-funded research projects have long-lived repositories here, named after th
 
 ## Students and fellows
 
-Bachelor's and master's students at FHNW and visiting fellows publish the code and data behind their theses and papers here once the work is finished. Each has its own repository with a README, a licence, citation metadata (`CITATION.cff`) and a Zenodo DOI for every release, so that results can be reproduced and cited. Current and [previous students](https://www.patrikchristen.com/previous_students.html) are listed on the website.
+Bachelor's and master's students at FHNW and visiting fellows publish the code and data behind their theses and papers here once the work is finished. Each has its own repository with a README, a licence, citation metadata (`CITATION.cff`), and a Zenodo DOI for every release, so that results can be reproduced and cited. Current and [previous students](https://www.patrikchristen.com/previous_students.html) are listed on the website.
 
-Interested in a thesis on agent-based modelling, simulation or process-relational mathematics? Get in touch via the [website](https://www.patrikchristen.com).
+Interested in a thesis on agent-based modelling, simulation, or process-relational mathematics? Get in touch via the [website](https://www.patrikchristen.com).
 
 ## Open science
 
