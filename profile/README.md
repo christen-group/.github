@@ -18,9 +18,13 @@ Our work brings together three things that are usually kept apart:
 
 <!-- Add one row per public repository. Student theses: name the student and degree. -->
 
-## Student projects
+## Research projects
 
-Bachelor's and master's students at FHNW publish their thesis code and data here once the thesis is graded. Each project has its own repository with a README, a licence, citation metadata (`CITATION.cff`) and a Zenodo DOI for every release, so that results can be reproduced and cited. Current and [previous students](https://www.patrikchristen.com/previous_students.html) are listed on the website.
+Grant-funded research projects have long-lived repositories here, named after the project rather than a person. They hold the project's code, data and documentation as the work develops. Each release gets a Zenodo DOI, and papers from the project cite the release they used.
+
+## Students and fellows
+
+Bachelor's and master's students at FHNW and visiting fellows publish the code and data behind their theses and papers here once the work is finished. Each has its own repository with a README, a licence, citation metadata (`CITATION.cff`) and a Zenodo DOI for every release, so that results can be reproduced and cited. Current and [previous students](https://www.patrikchristen.com/previous_students.html) are listed on the website.
 
 Interested in a thesis on agent-based modelling, simulation or process-relational mathematics? Get in touch via the [website](https://www.patrikchristen.com).
 
