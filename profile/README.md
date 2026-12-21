@@ -1,10 +1,5 @@
 # Christen Research Group
 
-[Patrik Christen](https://www.patrikchristen.com)  
-Professor of Applied Mathematics, [Institute for Information Systems, FHNW](https://www.fhnw.ch/en/business/about/institutes/information-systems)  
-Associate Fellow, [INET Oxford](https://www.inet.ox.ac.uk), University of Oxford  
-[ORCID](https://orcid.org/0000-0001-8854-0682)
-
 **Whiteheadian computational engineering: process-relational modelling and high-performance simulation of socio-technical systems**
 
 We build mathematical models and simulation software for systems whose structure changes as they run: economies whose supply networks rewire after a shock, cybercrime ecosystems whose actors and platforms keep shifting, and cellular automata whose patterns emerge and dissolve.
