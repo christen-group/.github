@@ -8,7 +8,7 @@ All repositories in `christen-group` follow a standardized lowercase, hyphen-sep
    `<area>-<topic>-<firstauthor>-<year>`
 2. **Seminar & Course Projects:**  
    `<area>-<topic>-seminar-<firstauthor>-<year>`
-3. **Research Projects (grant-funded, long-lived):**  
+3. **Research Projects (long-lived):**  
    `<area>-<project>` *(no author or year suffix)*
 
 The year is the year the work starts.
