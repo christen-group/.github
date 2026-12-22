@@ -22,7 +22,7 @@ Our work brings together three things that are usually kept apart:
 
 ## Research projects
 
-Grant-funded research projects have long-lived repositories here, named after the project rather than a person. They hold the project's code, data, and documentation as the work develops. Each release gets a Zenodo DOI, and papers from the project cite the release they used.
+Long-lived projects have their repositories here, named after the project rather than a person. They hold the project's code, data, and documentation as the work develops. Each release gets a Zenodo DOI, and papers from the project cite the release they used.
 
 ## Students and fellows
 
