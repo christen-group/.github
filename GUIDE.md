@@ -55,6 +55,22 @@ git push -u origin main
 1. Log in to [Zenodo](https://zenodo.org) with your GitHub account.
 2. Go to **Account → GitHub**, click **Sync now**, and toggle **ON** `christen-group/<repo-name>`. *(If `christen-group` is not listed, check GitHub **Settings → Applications → Authorized OAuth Apps → Zenodo** and grant organization access.)*
 3. On GitHub, open your repository's **Releases → Draft a new release**.
-4. Create tag **`v1.0.0`**, add a short release title (`v1.0.0: Initial public release`), and click **Publish release**.
+4. Go through the **release checklist** below. Then create tag **`v1.0.0`**, add the release title (`v1.0.0 (accompanies arXiv:XXXX.XXXXX)`), paste the version's `CHANGELOG.md` section as the description, and click **Publish release**.
 5. Wait 1–2 minutes for Zenodo to archive the release and mint a permanent DOI (`10.5281/zenodo.<ID>`).
 6. Add the Zenodo DOI badge to your `README.md` and cite both the GitHub URL and Zenodo DOI in your thesis or manuscript's **Data and code availability** section.
+
+### Release checklist
+
+Every release is archived on Zenodo with a permanent DOI, and a Zenodo record cannot be deleted. Switch a repository on in Zenodo only when it is ready, because every release, including an accidental one, is minted. Check before each release:
+
+- [ ] **Title** in `CITATION.cff` is the title of the arXiv article (not the thesis title).
+- [ ] **Affiliations** in `CITATION.cff`, worded exactly as follows:
+  - students: `Institute for Information Systems, FHNW University of Applied Sciences and Arts Northwestern Switzerland`
+  - Patrik Christen: `Institute for Information Systems, FHNW University of Applied Sciences and Arts Northwestern Switzerland; Institute for New Economic Thinking at the Oxford Martin School, University of Oxford`
+  - In Zenodo's edit form, enter multiple affiliations as separate entries.
+- [ ] **No abstract** in `CITATION.cff` and no description on Zenodo.
+- [ ] **No personal details** in any file: local paths and user names (for example `C:\Users\<name>\...` in recorded interpreter paths or environment metadata) are replaced, e.g. by `python.exe`. Note the change in `CHANGELOG.md` and state that no measured value changed.
+- [ ] **Journal** named only once the manuscript is actually submitted. Until then, cite the arXiv preprint only (`journal: "arXiv preprint"` under `preferred-citation`; no journal in `README.md`, `CHANGELOG.md` or the release text). Never put a journal in the release title.
+- [ ] **Release title** in the form `v1.0.0 (accompanies arXiv:XXXX.XXXXX)`; **release description** is the `CHANGELOG.md` section of that version.
+- [ ] **Names**: every author named in `CITATION.cff` has agreed to appear in the permanent Zenodo record.
+- [ ] **After minting**: add the concept DOI (all versions) to `CITATION.cff` (`doi:`), `README.md` and `CHANGELOG.md`.
