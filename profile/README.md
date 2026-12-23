@@ -14,6 +14,7 @@ Our work brings together three things that are usually kept apart:
 
 | Repository | Description | Artefact |
 |---|---|---|
+| [abm-memory-tofighi-2026](https://github.com/christen-group/abm-memory-tofighi-2026) | Memory-aware programming patterns for agent-based economic models: selective history access, bounded rolling histories, incremental archival, and compact numeric representation (prototype based on the INET Oxford macromodel) | Paper,&nbsp;S.&nbsp;Tofighi&nbsp;&amp;&nbsp;P.&nbsp;Christen,&nbsp;[arXiv:2612.34836](https://arxiv.org/abs/2612.34836),&nbsp;2026<br>[BSc&nbsp;thesis](https://studierendenprojekte.wirtschaft.fhnw.ch/en/view/5094),&nbsp;S.&nbsp;Tofighi,&nbsp;FHNW,&nbsp;2026 |
 | [abm-macro-toolbox](https://github.com/christen-group/abm-macro-toolbox) | Short Jupyter examples of working with the INET Oxford macroeconomic agent-based model, for students of economics and finance | Educational&nbsp;collection,&nbsp;ongoing,&nbsp;2026 |
 | [math-lean-toolbox](https://github.com/christen-group/math-lean-toolbox) | Basic programming elements in Lean 4 and C++23, side by side: definitions and proofs in Lean (with Mathlib and CSLib), implementations in C++ | Educational&nbsp;collection,&nbsp;ongoing,&nbsp;2026 |
 | [prog-cpp-toolbox](https://github.com/christen-group/prog-cpp-toolbox) | Standalone educational C++ examples: data layout, time and memory measurement, hardware performance, parallelism, reproducibility, and the compiler | Educational&nbsp;collection,&nbsp;ongoing,&nbsp;2026 |
