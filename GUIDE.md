@@ -52,12 +52,12 @@ git push -u origin main
 ```
 
 ### 3. Mint a Permanent DOI via Zenodo
-1. Log in to [Zenodo](https://zenodo.org) with your GitHub account.
-2. Go to **Account → GitHub**, click **Sync now**, and toggle **ON** `christen-group/<repo-name>`. *(If `christen-group` is not listed, check GitHub **Settings → Applications → Authorized OAuth Apps → Zenodo** and grant organization access.)*
-3. On GitHub, open your repository's **Releases → Draft a new release**.
-4. Go through the **release checklist** below. Then create tag **`v1.0.0`**, add the release title (`v1.0.0 (accompanies arXiv:XXXX.XXXXX)`), paste the version's `CHANGELOG.md` section as the description, and click **Publish release**.
-5. Wait 1–2 minutes for Zenodo to archive the release and mint a permanent DOI (`10.5281/zenodo.<ID>`).
-6. Add the Zenodo DOI badge to your `README.md` and cite both the GitHub URL and Zenodo DOI in your thesis or manuscript's **Data and code availability** section.
+Releases and DOIs are made by **Patrik Christen** only. Group members do not switch repositories on in Zenodo and do not publish GitHub releases.
+
+1. **You:** go through the **release checklist** below and tell Patrik when the repository is ready.
+2. **Patrik:** checks the repository, switches it **ON** in Zenodo (**Account → GitHub → Sync now**), and publishes the GitHub release: tag **`v1.0.0`**, release title `v1.0.0 (accompanies arXiv:XXXX.XXXXX)`, and the version's `CHANGELOG.md` section as the description.
+3. Zenodo archives the release and mints a permanent DOI (`10.5281/zenodo.<ID>`) within a few minutes. Patrik sends you the DOIs.
+4. **You:** add the concept DOI to `CITATION.cff`, `README.md` and `CHANGELOG.md`, and cite both the GitHub URL and the Zenodo DOI in your thesis or manuscript's **Data and code availability** section.
 
 ### Release checklist
 
