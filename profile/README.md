@@ -14,6 +14,7 @@ Our work brings together three things that are usually kept apart:
 
 | Repository | Description | Artefact |
 |---|---|---|
+| [abm-macro-toolbox](https://github.com/christen-group/abm-macro-toolbox) | Short Jupyter examples of working with the INET Oxford macroeconomic agent-based model, for students of economics and finance | Educational&nbsp;collection,&nbsp;ongoing,&nbsp;2026 |
 | [math-lean-toolbox](https://github.com/christen-group/math-lean-toolbox) | Basic programming elements in Lean 4 and C++23, side by side: definitions and proofs in Lean (with Mathlib and CSLib), implementations in C++ | Educational&nbsp;collection,&nbsp;ongoing,&nbsp;2026 |
 | [prog-cpp-toolbox](https://github.com/christen-group/prog-cpp-toolbox) | Standalone educational C++ examples: data layout, time and memory measurement, hardware performance, parallelism, reproducibility, and the compiler | Educational&nbsp;collection,&nbsp;ongoing,&nbsp;2026 |
 | [ca-motif-fingerprinting](https://github.com/christen-group/ca-motif-fingerprinting) | Space-time motif fingerprints of cellular automata and lattice models | Research&nbsp;project,&nbsp;in&nbsp;preparation,&nbsp;2026 |
