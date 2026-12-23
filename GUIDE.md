@@ -39,17 +39,23 @@ Before pushing to `christen-group`, verify that your repository contains:
 - **`CITATION.cff`:** Structured citation metadata (used automatically by Zenodo to populate author names, ORCIDs, title, and license).
 - **`.gitignore`:** Exclude bytecode (`__pycache__/`, `*.pyc`), virtual environments (`.venv/`), IDE folders (`.vscode/`, `.idea/`), and large regenerable binary caches (`*.pkl`, raw datasets exceeding GitHub limits). Keep generated summary CSV tables and figures so results can be inspected directly.
 
-### 2. Push to `christen-group`
-Create a **Public** repository in `christen-group` following the naming convention above (Zenodo only indexes public repositories) and push your `main` branch:
+### 2. Bring the repository into `christen-group`
+Group members cannot create repositories in `christen-group` themselves. There are two ways in; both keep the naming convention above:
 
-```bash
-git init
-git branch -M main
-git add .
-git commit -m "Initial release v1.0.0"
-git remote add origin https://github.com/christen-group/<repo-name>.git
-git push -u origin main
-```
+- **Patrik creates the repository** in `christen-group` and gives you write access. You then push your `main` branch:
+
+  ```bash
+  git init
+  git branch -M main
+  git add .
+  git commit -m "Initial version"
+  git remote add origin https://github.com/christen-group/<repo-name>.git
+  git push -u origin main
+  ```
+
+- **You transfer your own repository:** on GitHub, open your repository's **Settings → General → Danger Zone → Transfer ownership** and transfer it to Patrik (`patrik-christen`), who moves it into `christen-group` and renames it according to the naming convention. Tell him first, so that he expects the transfer.
+
+The repository must be **public** before it can be archived on Zenodo (Zenodo only indexes public repositories).
 
 ### 3. Mint a Permanent DOI via Zenodo
 Releases and DOIs are made by **Patrik Christen** only. Group members do not switch repositories on in Zenodo and do not publish GitHub releases.
