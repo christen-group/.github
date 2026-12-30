@@ -29,7 +29,7 @@ Long-lived projects have their repositories here, named after the project rather
 
 ## Students and fellows
 
-Bachelor's and master's students at FHNW and visiting fellows publish the code and data behind their theses and papers here once the work is finished. Each has its own repository with a README, a licence, citation metadata (`CITATION.cff`), and a Zenodo DOI for every release, so that results can be reproduced and cited. Current and [previous students](https://www.patrikchristen.com/previous_students.html) are listed on the website.
+Bachelor's and master's students at FHNW and visiting fellows publish the code and data behind their theses and papers here once the work is finished. Each has its own repository with a README, a licence, citation metadata (`CITATION.cff`), and a Zenodo DOI for every release, so that results can be reproduced and cited. Current and [previous students](https://www.patrikchristen.com/group.html#previous) are listed on the website.
 
 Interested in a thesis on agent-based modelling, simulation, or process-relational mathematics? Get in touch via the [website](https://www.patrikchristen.com).
 
@@ -40,6 +40,6 @@ Interested in a thesis on agent-based modelling, simulation, or process-relation
 - Preprints on [arXiv](https://arxiv.org)
 - "Cite this repository" metadata in each project
 
-Publications: [journal articles](https://www.patrikchristen.com/journal_publications.html) / [conference papers](https://www.patrikchristen.com/conference_full_papers.html)
+Publications: [journal articles](https://www.patrikchristen.com/publications.html#journal) / [conference papers](https://www.patrikchristen.com/publications.html#conference)
 
 Group members: see the [guide](https://github.com/christen-group/.github/blob/main/GUIDE.md) for repository naming and the release workflow.
