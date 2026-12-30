@@ -2,13 +2,13 @@
 
 **Whiteheadian computational engineering: process-relational modelling and high-performance simulation of socio-technical systems**
 
-We build mathematical models and simulation software for systems whose structure changes as they run: economies whose supply networks rewire after a shock, cybercrime ecosystems whose actors and platforms keep shifting, and cellular automata whose patterns emerge and dissolve.
+We build mathematical models and simulation software for systems whose structure changes as they run: economies whose supply networks rewire after a shock, and cellular automata whose patterns emerge and dissolve. We are now turning to cybercrime ecosystems, whose actors and platforms keep shifting.
 
-Our work brings together three things that are usually kept apart:
+We start from Whitehead's process philosophy, in which events and their relations come first, and things are patterns that endure. We state our reading of it in mathematics and implement this directly in C++ that fits the hardware. Mathematics, models, and software are three sides of the same work:
 
-- **Process-relational mathematics**, inspired by A. N. Whitehead's philosophy of organism, in which relations and events, not fixed objects, are the basic building blocks.
-- **Agent-based and cellular-automata models** of economic, social, and socio-technical systems.
-- **Hardware-aware simulation software** that runs such models efficiently on multicore CPUs, GPUs, and supercomputers.
+- **Mathematics:** process-relational mathematics that states A. N. Whitehead's process philosophy as a formalism, with events and relations as the basic building blocks.
+- **Models:** agent-based and cellular-automata models of economic, social, and socio-technical systems.
+- **Software:** hardware-aware simulation software that makes efficient use of memory and multicore CPUs, and aims at GPUs and supercomputers.
 
 ## Repositories
 
